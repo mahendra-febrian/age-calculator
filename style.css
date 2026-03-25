@@ -1,0 +1,92 @@
+/* || FONTS */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* || GENERAL STYLES */
+/* BLOCKS */
+body {
+  align-items: center;
+  display: flex;
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 500;
+  height: 100vh;
+  justify-content: center;
+}
+
+input,
+button {
+  font-family: inherit;
+  font-optical-sizing: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+/* #region COPY THIS REGION */
+/* || VARIABLES */
+:root {
+  /* BORDERS */
+  --AC-BORDER-RADIUS: 5px;
+
+  /* MARGINS */
+  --MARGIN-M: 1rem;
+  --MARGIN-S: 0.5rem;
+}
+
+/* || GENERAL STYLES */
+/* BLOCKS */
+
+.age-calculator {
+  width: 50vw;
+}
+
+/* ELEMENTS */
+.age-calculator__fieldset {
+  border: none;
+}
+
+.age-calculator__legend {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: var(--MARGIN-M);
+  text-align: center;
+}
+
+.age-calculator__form {
+  display: flex;
+  flex-direction: column;
+}
+
+.age-calculator__label {
+  margin-bottom: var(--MARGIN-S);
+}
+
+.age-calculator__input {
+  border-radius: var(--AC-BORDER-RADIUS);
+  border: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--MARGIN-S);
+  padding: 0.5rem;
+}
+.age-calculator__input :is(*, *:active) {
+  border: none;
+  outline: none;
+}
+
+.age-calculator__button {
+  background-color: #525252;
+  border-radius: var(--AC-BORDER-RADIUS);
+  border: none;
+  color: white;
+  margin-bottom: var(--MARGIN-M);
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.age-calculator__p {
+  margin: 0;
+  text-align: center;
+}
+
+/* #endregion COPY THIS REGION */

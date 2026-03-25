@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/js-datepicker/dist/datepicker.min.css"
+    />
+    <!-- #region COPY THIS REGION (1) -->
+    <script defer src="https://unpkg.com/js-datepicker"></script>
+    <!-- #endregion COPY THIS REGION (1) -->
+    <script defer type="module" src="script.js"></script>
+    <title>Age Calculator</title>
+  </head>
+  <body>
+    <!-- #region COPY THIS REGION (2) -->
+    <article class="age-calculator">
+      <form class="age-calculator__form">
+        <fieldset class="age-calculator__fieldset">
+          <legend class="age-calculator__legend">Age Calculator</legend>
+          <label class="age-calculator__label" for="ageCalculatorInput"
+            >Enter your birth date:</label
+          >
+          <section class="age-calculator__input">
+            <input
+              id="ageCalculatorInput"
+              type="text"
+              placeholder="Day Month Date Year"
+            />
+            <button disabled="disabled">📅</button>
+          </section>
+          <button
+            id="ageCalculatorCalculate"
+            class="age-calculator__button"
+          >
+            Calculate
+          </button>
+          <p id="ageCalculatorResult" class="age-calculator__p"></p>
+        </fieldset>
+      </form>
+    </article>
+    <!-- #endregion COPY THIS REGION (2) -->
+  </body>
+</html>
